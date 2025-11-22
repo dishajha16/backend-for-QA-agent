@@ -14,10 +14,7 @@ app = FastAPI(title="Autonomous QA Agent Backend")
 # --- CORS SETTINGS ---
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:8501",
-        "https://autonomous-app-agent-hszcbfvzvwhc6gwif589fk.streamlit.app"
-    ],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
